@@ -45,8 +45,8 @@ src/
 
 ```bash
 # clone o repositório
-git clone https://github.com/seu-usuario/java-http-server.git
-cd java-http-server
+git clone https://github.com/Kelder-dasilva/server_socket_http.git
+cd server_socket_http
 
 # compile
 javac -d out -sourcepath src src/app/Main.java
